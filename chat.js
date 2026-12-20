@@ -5,7 +5,7 @@
   var LANG = s.dataset.locale === "en" ? "en" : "es";
   var API = s.dataset.api || "https://app.chat-dock.com";
   var RT = s.dataset.rt || "https://rt.chat-dock.com";
-  var WORKER = s.dataset.worker || "https://chatdock-api.REPLACE_ME.workers.dev";
+  var WORKER = s.dataset.worker || "https://chatdock-api.ricardo-ruiz-doblerrecords.workers.dev";
   var T = {
     es: { title: "Habla con Luna", sub: "Asistente de ChatDock", hi: "¡Hola! 👋 Soy Luna. Pregúntame lo que quieras sobre ChatDock.", ph: "Escribe tu mensaje...", send: "Enviar", open: "Abrir chat", leave: "Dejar mis datos", back: "Volver al chat", name: "Nombre", email: "Correo", msg: "¿Cómo podemos ayudarte?", submit: "Enviar mensaje", err: "Completa nombre y un correo válido.", sent: "¡Gracias! Nuestro equipo te responderá muy pronto.", fail: "No pude responder ahora. Deja tus datos y te contactamos.", sending: "Enviando..." },
     en: { title: "Chat with Luna", sub: "ChatDock assistant", hi: "Hi! 👋 I'm Luna. Ask me anything about ChatDock.", ph: "Write a message...", send: "Send", open: "Open chat", leave: "Leave my details", back: "Back to chat", name: "Name", email: "Email", msg: "How can we help?", submit: "Send message", err: "Enter your name and a valid email.", sent: "Thanks! Our team will reply very soon.", fail: "I couldn't answer right now. Leave your details and we'll contact you.", sending: "Sending..." }
