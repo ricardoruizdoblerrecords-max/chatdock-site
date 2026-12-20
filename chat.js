@@ -41,6 +41,7 @@
       ".lk{border:0;background:none;color:#666;font-size:12px;padding:6px;cursor:pointer;text-decoration:underline;flex:none}" +
       ".form{display:none;flex:1;overflow:auto;padding:16px;background:#f7f7f7}.lead .form{display:block}.lead .msgs,.lead .in,.lead .lk.x{display:none}" +
       ".form input,.form textarea{width:100%;border:1px solid #ddd;border-radius:10px;padding:10px 12px;font-size:14px;margin-bottom:8px;background:#fff;color:#111}.form textarea{min-height:90px;resize:vertical}" +
+      ".dt{display:inline-flex;gap:4px;align-items:center;height:20px}.dt i{width:7px;height:7px;border-radius:50%;background:#a3a3a3;animation:b 1.2s infinite ease-in-out}.dt i:nth-child(2){animation-delay:.15s}.dt i:nth-child(3){animation-delay:.3s}@keyframes b{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-5px);opacity:1}}" +
       ".e{color:#b00020;font-size:13px;margin:0 0 8px}.k{font-size:14px;line-height:1.5}</style>" +
       '<div id="root"><div class="c"><div class="h"><b>' + T.title + "</b><span>● " + T.sub + '</span></div>' +
       '<div class="msgs" id="msgs"></div>' +
@@ -73,7 +74,7 @@
       if (!text || busy) return;
       inp.value = ""; busy = true;
       add("user", text); hist.push({ role: "user", content: text });
-      var wait = add("assistant", "…");
+      var wait = add("assistant", ""); wait.innerHTML = '<span class="dt"><i></i><i></i><i></i></span>';
       post("/chat", { messages: hist, lang: LANG })
         .then(function (j) { if (!j.reply) throw 0; wait.textContent = j.reply; hist.push({ role: "assistant", content: j.reply }); })
         .catch(function () { wait.textContent = T.fail; hist.pop(); lead(true); })
