@@ -53,7 +53,7 @@ h1{font-size:clamp(36px,5.4vw,64px);line-height:1.06;letter-spacing:-.035em;marg
 .fc h3,.st h3{position:relative;font-size:17px;margin-bottom:8px;letter-spacing:-.01em}.fc p,.st p{position:relative;font-size:14.5px;color:var(--mut)}
 .sg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;position:relative}.sg::before{content:"";position:absolute;top:30px;left:16%;right:16%;border-top:2px dashed var(--line)}
 .st{position:relative;text-align:center;padding:0 12px}.sn{width:60px;height:60px;margin:0 auto 20px;border-radius:50%;display:grid;place-items:center;font-size:22px;font-weight:700;background:#0b0b14;border:1px solid rgba(124,92,255,.6);box-shadow:0 0 30px rgba(124,92,255,.35)}
-.pg{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:860px;margin:0 auto}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1080px;margin:0 auto}
 .pc{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px;transition:.3s}.pc:hover{transform:translateY(-5px)}
 .pc.pop{background:linear-gradient(180deg,rgba(124,92,255,.16),rgba(34,211,238,.05));border-color:rgba(124,92,255,.6);box-shadow:0 30px 80px -30px rgba(124,92,255,.7)}
 .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--a),var(--b));font-size:12px;font-weight:700;padding:4px 14px;border-radius:99px}
@@ -66,5 +66,6 @@ summary{list-style:none;cursor:pointer;padding:19px 0;font-weight:600;display:fl
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
 .fg .reveal:nth-child(3n+2){transition-delay:.08s}.fg .reveal:nth-child(3n){transition-delay:.16s}
 @media(max-width:900px){.nav{display:none}.hero{grid-template-columns:1fr;padding-top:40px}.fg,.sg{grid-template-columns:1fr 1fr}.sg::before{display:none}.stats{grid-template-columns:1fr 1fr}.f1{left:0}.f2{right:0}}
+@media(max-width:900px){.pg{grid-template-columns:1fr;max-width:460px}}
 @media(max-width:600px){.fg,.sg,.pg{grid-template-columns:1fr}.login{display:none}.sec{padding-top:70px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.m{display:block}.typing{display:none!important}}
